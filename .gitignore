@@ -1,0 +1,9 @@
+```gitignore
+sapp
+*.exe
+*.out
+*.o
+*.dat
+*.bin
+.vscode/
+.DS_Store
