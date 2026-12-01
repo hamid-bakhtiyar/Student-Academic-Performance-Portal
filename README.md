@@ -13,10 +13,12 @@ A console-based C project built for **CSE 1290: Software Development I (DOS Prog
 
 ### Ubuntu / Linux
 gcc *.c -o sapp
+
 ./sapp
 
 ### Windows
 gcc *.c -o sapp.exe
+
 sapp.exe
 
 ## Course & Team Details
